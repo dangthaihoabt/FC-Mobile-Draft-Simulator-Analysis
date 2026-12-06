@@ -1,0 +1,6 @@
+{
+  "name": "FC Mobile Draft & Pity Simulator",
+  "description": "Công cụ phân tích xác suất Markov, mô phỏng Monte Carlo và thử nghiệm cơ chế Pity cho FC Mobile Draft.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
