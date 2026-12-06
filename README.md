@@ -2,6 +2,8 @@
 
 A rigorous mathematical analyzer, finite-budget Monte Carlo risk simulator, and interactive draw tester for **FC Mobile Draft & Pity** mechanics. Built with React 19, TypeScript, Tailwind CSS v4, and Vite.
 
+# Demo: https://fcm-draft-simulator-and-analysis.ai.studio
+
 ---
 
 ## 🌟 Key Features
