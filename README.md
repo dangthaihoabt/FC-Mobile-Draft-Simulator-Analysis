@@ -50,27 +50,6 @@ A rigorous mathematical analyzer, finite-budget Monte Carlo risk simulator, and 
 
 ---
 
-## 📐 Pity Mechanics & State Machine
-
-On every draw, both pity counters increment by 1 (`pity_A += 1`, `pity_B += 1`):
-
-1. **Case 1 — Hard Pity A Trigger (`pity_A >= b`)**:
-   - Strictly guarantees a **Pool A** card.
-   - Absolute priority over Pool B, even when `pity_B >= a` occurs simultaneously.
-   - Resets both counters to zero: `pity_A = 0`, `pity_B = 0`.
-2. **Case 2 — Hard Pity B Trigger (`pity_B >= a` and `pity_A < b`)**:
-   - Pool C is suppressed; its probability is redirected into **Pool B** (`1 - pA`).
-   - Pool A retains its natural base probability `pA`.
-   - If Pool A hits naturally: Both counters reset to zero (`pity_A = 0`, `pity_B = 0`).
-   - If Pool B hits: Resets `pity_B = 0` only; `pity_A` progress is preserved.
-3. **Case 3 — Normal Draw (`pity_A < b` and `pity_B < a`)**:
-   - Drawn according to base probabilities `(pA, pB, pC)`.
-   - Pool A hit: Resets both counters to zero.
-   - Pool B hit: Resets `pity_B = 0`, preserves `pity_A`.
-   - Pool C hit: Both counters remain unchanged.
-
----
-
 ## 🛠️ Tech Stack
 
 - **Frontend Core**: React 19, TypeScript, Vite
